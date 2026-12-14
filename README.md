@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,55:396685,100:79ADAD&height=210&section=header&text=Teyzix%20FSM&fontSize=52&fontColor=F4F8FA&fontAlignY=38&desc=Offline-First%20Field%20Service%20Management%20Application&descSize=18&descAlignY=58" alt="Teyzix FSM Banner" width="100%" />
+<img src="assets/banner.svg" alt="Teyzix FSM Banner" width="100%" />
 
 <br />
 
@@ -344,6 +344,6 @@ flutter test
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,55:396685,100:79ADAD&height=110&section=footer" alt="Teyzix FSM Footer" width="100%" />
+<img src="assets/footer.svg" alt="Teyzix FSM Footer" width="100%" />
 
 </div>
